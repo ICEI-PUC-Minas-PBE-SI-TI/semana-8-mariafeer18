@@ -5,15 +5,15 @@ Nesta atividade, você irá fazer exercícios de programação com o objetivo de
 
 ## Informações Gerais
 
-- Nome:
-- Matrícula:
+- Nome: Maria Fernanda Flores Costa
+- Matrícula: 927423
 
 ## Prints do console do navegador
 
-<<  COLOQUE A IMAGEM - LISTAGEM DE TÍTULOS - AQUI >>
+<< ![LISTAGEM DE TÍTULOS](<public/images/LISTA DE TITULOS.png>) >>
 
-<<  COLOQUE A IMAGEM - CÁLCULO DE MÉDIAS - AQUI >>
+<< ![CALCULO DE MÉDIAS](<public/images/MEDIA DAS NOTAS.png>)>>
 
-<<  COLOQUE A IMAGEM - RESUMO DE VERIFICAÇÕES (SOME E EVERY) - AQUI >>
+<< ![SOME E EVERY](<public/images/SOME E EVERY.png>) >>
 
-<<  COLOQUE A IMAGEM - PÁGINA COM O RESUMO - AQUI >>
+<< ![RESUMO DO CATÁLOGO](<public/images/RESUMO DO CATALOGO.png>)>>
